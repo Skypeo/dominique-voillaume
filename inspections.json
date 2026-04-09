@@ -1,0 +1,435 @@
+[
+  {
+    "url": "https://www.9to5studio.it/",
+    "file": "shots\\01_www_9to5studio_it.png",
+    "file2": "shots\\01_www_9to5studio_it_b.png",
+    "sig": {
+      "bgColor": "rgba(0, 0, 0, 0)",
+      "textColor": "rgb(0, 0, 0)",
+      "fontFamily": "PPNeueMontreal, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "hasGsap": false,
+      "hasLenis": false,
+      "hasThree": false,
+      "radii": [
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "sectionBg": [
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "oklab(0.999994 0.0000455678 0.0000200868)",
+        "rgba(0, 0, 0, 0)"
+      ]
+    }
+  },
+  {
+    "url": "https://maximatherapy.com/",
+    "file": "shots\\02_maximatherapy_com.png",
+    "file2": "shots\\02_maximatherapy_com_b.png",
+    "sig": {
+      "bgColor": "rgba(0, 0, 0, 0)",
+      "textColor": "rgb(0, 0, 0)",
+      "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1FontFamily": "\"Robuck Rounded\"",
+      "h1FontSize": "214.286px",
+      "h1FontWeight": "400",
+      "h1Transform": "uppercase",
+      "h1LetterSpacing": "normal",
+      "h1Text": "THE FIRST YEARS MATTER MOST",
+      "hasGsap": false,
+      "hasLenis": false,
+      "hasThree": false,
+      "radii": [
+        "47.619px",
+        "47.619px",
+        "47.619px",
+        "47.619px",
+        "50%",
+        "50%",
+        "50%",
+        "23.8095px"
+      ],
+      "sectionBg": [
+        "rgb(253, 203, 64)",
+        "rgba(0, 0, 0, 0)"
+      ]
+    }
+  },
+  {
+    "url": "https://www.champions4good.club/",
+    "file": "shots\\03_www_champions4good_club.png",
+    "file2": "shots\\03_www_champions4good_club_b.png",
+    "sig": {
+      "bgColor": "rgb(251, 251, 251)",
+      "textColor": "rgb(51, 51, 51)",
+      "fontFamily": "Arial, sans-serif",
+      "h1FontFamily": "\"Druk Condensed Super Desktop\", Arial, sans-serif",
+      "h1FontSize": "316.8px",
+      "h1FontWeight": "400",
+      "h1Transform": "none",
+      "h1LetterSpacing": "normal",
+      "h1Text": "YOURNETWORK OF\nGAME CHANGERS",
+      "hasGsap": false,
+      "hasLenis": false,
+      "hasThree": false,
+      "radii": [
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "6px"
+      ],
+      "sectionBg": [
+        "rgb(35, 0, 43)"
+      ]
+    }
+  },
+  {
+    "url": "https://artemshcherban.com/",
+    "file": "shots\\04_artemshcherban_com.png",
+    "file2": "shots\\04_artemshcherban_com_b.png",
+    "sig": {
+      "bgColor": "rgb(255, 255, 255)",
+      "textColor": "rgb(15, 15, 15)",
+      "fontFamily": "Arial, sans-serif",
+      "hasGsap": true,
+      "hasLenis": true,
+      "hasThree": false,
+      "radii": [],
+      "sectionBg": []
+    }
+  },
+  {
+    "url": "https://www.drinksom.eu/",
+    "file": "shots\\05_www_drinksom_eu.png",
+    "file2": "shots\\05_www_drinksom_eu_b.png",
+    "sig": {
+      "bgColor": "rgb(255, 255, 255)",
+      "textColor": "rgb(14, 15, 17)",
+      "fontFamily": "\"ABC Diatype\", system-ui, sans-serif",
+      "hasGsap": false,
+      "hasLenis": false,
+      "hasThree": false,
+      "radii": [
+        "4px",
+        "4px",
+        "100px",
+        "100px",
+        "100px",
+        "100px",
+        "4px",
+        "0px"
+      ],
+      "sectionBg": [
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)"
+      ]
+    }
+  },
+  {
+    "url": "https://artefakt.mov/",
+    "file": "shots\\06_artefakt_mov.png",
+    "file2": "shots\\06_artefakt_mov_b.png",
+    "sig": {
+      "bgColor": "rgb(0, 0, 0)",
+      "textColor": "rgb(255, 255, 255)",
+      "fontFamily": "TronicaMono, sans-serif",
+      "h1FontFamily": "TronicaMono, sans-serif",
+      "h1FontSize": "12px",
+      "h1FontWeight": "400",
+      "h1Transform": "uppercase",
+      "h1LetterSpacing": "normal",
+      "h1Text": "ARTEFAKT.MOV IS A HYBRID PRODUCTION COMPANY FUSING HIGH-END COMMERCIAL WORK WITH",
+      "hasGsap": false,
+      "hasLenis": true,
+      "hasThree": false,
+      "radii": [
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "sectionBg": [
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)"
+      ]
+    }
+  },
+  {
+    "url": "https://www.iyo.ai/",
+    "file": "shots\\07_www_iyo_ai.png",
+    "file2": "shots\\07_www_iyo_ai_b.png",
+    "sig": {
+      "bgColor": "rgb(16, 16, 16)",
+      "textColor": "rgb(51, 51, 51)",
+      "fontFamily": "Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+      "h1FontFamily": "Magnetik, Arial, sans-serif",
+      "h1FontSize": "33.6px",
+      "h1FontWeight": "400",
+      "h1Transform": "none",
+      "h1LetterSpacing": "normal",
+      "h1Text": "",
+      "hasGsap": false,
+      "hasLenis": false,
+      "hasThree": false,
+      "radii": [
+        "0px",
+        "0px",
+        "12.8px",
+        "0px",
+        "12.8px",
+        "0px",
+        "0px",
+        "12.8px"
+      ],
+      "sectionBg": []
+    }
+  },
+  {
+    "url": "https://vastspace.com/",
+    "file": "shots\\08_vastspace_com.png",
+    "file2": "shots\\08_vastspace_com_b.png",
+    "sig": {
+      "bgColor": "rgb(255, 255, 255)",
+      "textColor": "rgb(42, 44, 47)",
+      "fontFamily": "\"Owners Text\", sans-serif",
+      "h1FontFamily": "Owners, sans-serif",
+      "h1FontSize": "76px",
+      "h1FontWeight": "500",
+      "h1Transform": "none",
+      "h1LetterSpacing": "normal",
+      "h1Text": "Building\nnext-generation\nspace stations",
+      "hasGsap": false,
+      "hasLenis": true,
+      "hasThree": false,
+      "radii": [
+        "0px",
+        "2px",
+        "2px",
+        "2px",
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "sectionBg": [
+        "rgba(0, 0, 0, 0)",
+        "rgb(42, 44, 47)",
+        "rgb(179, 171, 163)",
+        "rgb(253, 252, 244)"
+      ]
+    }
+  },
+  {
+    "url": "https://sanrita.ca/",
+    "file": "shots\\09_sanrita_ca.png",
+    "file2": "shots\\09_sanrita_ca_b.png",
+    "sig": {
+      "bgColor": "rgba(0, 0, 0, 0)",
+      "textColor": "rgb(0, 0, 0)",
+      "fontFamily": "\"Times New Roman\"",
+      "h1FontFamily": "F37stout, \"F37stout Fallback\", ui-monospace, SFMono-Regular, Consolas, \"Liberation Mono\", Menlo, monospace",
+      "h1FontSize": "56px",
+      "h1FontWeight": "400",
+      "h1Transform": "uppercase",
+      "h1LetterSpacing": "normal",
+      "h1Text": "A CREATIVE STUDIO\n\nWHERE BRANDS AND\n\nSTORIES MOVE OFF-TRAILS",
+      "hasGsap": false,
+      "hasLenis": false,
+      "hasThree": false,
+      "radii": [],
+      "sectionBg": [
+        "rgb(221, 226, 228)",
+        "rgba(0, 0, 0, 0)"
+      ]
+    }
+  },
+  {
+    "url": "https://fluid.glass/",
+    "file": "shots\\10_fluid_glass.png",
+    "file2": "shots\\10_fluid_glass_b.png",
+    "sig": {
+      "bgColor": "rgba(0, 0, 0, 0)",
+      "textColor": "rgb(33, 35, 37)",
+      "fontFamily": "\"Aeonik Pro\"",
+      "h1FontFamily": "\"Aeonik Pro\"",
+      "h1FontSize": "18px",
+      "h1FontWeight": "400",
+      "h1Transform": "none",
+      "h1LetterSpacing": "normal",
+      "h1Text": "Fluid Glass",
+      "hasGsap": false,
+      "hasLenis": false,
+      "hasThree": false,
+      "radii": [
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "sectionBg": [
+        "rgb(243, 240, 236)",
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)"
+      ]
+    }
+  },
+  {
+    "url": "https://www.utopiatokyo.com/",
+    "file": "shots\\11_www_utopiatokyo_com.png",
+    "file2": "shots\\11_www_utopiatokyo_com_b.png",
+    "sig": {
+      "bgColor": "rgb(20, 23, 31)",
+      "textColor": "rgb(37, 37, 37)",
+      "fontFamily": "PPMori, Arial, sans-serif",
+      "h1FontFamily": "PPMori, Arial, sans-serif",
+      "h1FontSize": "197.28px",
+      "h1FontWeight": "600",
+      "h1Transform": "none",
+      "h1LetterSpacing": "-3.9456px",
+      "h1Text": "UTOPIATOKYO",
+      "hasGsap": true,
+      "hasLenis": true,
+      "hasThree": false,
+      "radii": [
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "sectionBg": [
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)"
+      ]
+    }
+  },
+  {
+    "url": "https://www.sutera.ch/",
+    "file": "shots\\12_www_sutera_ch.png",
+    "file2": "shots\\12_www_sutera_ch_b.png",
+    "sig": {
+      "bgColor": "rgba(0, 0, 0, 0)",
+      "textColor": "rgb(0, 0, 0)",
+      "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1FontFamily": "Bitter",
+      "h1FontSize": "66.528px",
+      "h1FontWeight": "300",
+      "h1Transform": "uppercase",
+      "h1LetterSpacing": "normal",
+      "h1Text": "Reality, By Design",
+      "hasGsap": false,
+      "hasLenis": false,
+      "hasThree": false,
+      "radii": [],
+      "sectionBg": [
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)"
+      ]
+    }
+  },
+  {
+    "url": "https://tlb.betteroff.studio/",
+    "file": "shots\\13_tlb_betteroff_studio.png",
+    "file2": "shots\\13_tlb_betteroff_studio_b.png",
+    "sig": {
+      "bgColor": "rgba(0, 0, 0, 0)",
+      "textColor": "rgb(0, 0, 0)",
+      "fontFamily": "sans",
+      "hasGsap": false,
+      "hasLenis": false,
+      "hasThree": false,
+      "radii": [
+        "4.8px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "3.84px",
+        "0px"
+      ],
+      "sectionBg": []
+    }
+  },
+  {
+    "url": "https://www.gq.com/sponsored/story/the-extraordinary-lab",
+    "file": "shots\\14_www_gq_com.png",
+    "file2": "shots\\14_www_gq_com_b.png",
+    "sig": {
+      "bgColor": "rgb(255, 255, 255)",
+      "textColor": "rgb(3, 3, 3)",
+      "fontFamily": "GaramondPremierPro, helvetica, sans-serif",
+      "hasGsap": false,
+      "hasLenis": false,
+      "hasThree": false,
+      "radii": [
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "sectionBg": [
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "rgba(0, 0, 0, 0)"
+      ]
+    }
+  },
+  {
+    "url": "https://corentinbernadou.com/",
+    "file": "shots\\15_corentinbernadou_com.png",
+    "file2": "shots\\15_corentinbernadou_com_b.png",
+    "sig": {
+      "bgColor": "rgba(0, 0, 0, 0)",
+      "textColor": "rgb(109, 109, 109)",
+      "fontFamily": "H, HelveticaNeue, Helvetica, sans-serif",
+      "h1FontFamily": "H, HelveticaNeue, Helvetica, sans-serif",
+      "h1FontSize": "11.4286px",
+      "h1FontWeight": "600",
+      "h1Transform": "none",
+      "h1LetterSpacing": "-0.228571px",
+      "h1Text": "Corentin Bernadou",
+      "hasGsap": true,
+      "hasLenis": false,
+      "hasThree": true,
+      "radii": [
+        "0px"
+      ],
+      "sectionBg": [
+        "rgba(0, 0, 0, 0)"
+      ]
+    }
+  }
+]
