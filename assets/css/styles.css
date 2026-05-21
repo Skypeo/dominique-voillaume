@@ -324,12 +324,12 @@ body.has-hero{padding-top:0}
 }
 .hero__title{
   font-family:var(--f-display);font-weight:700;
-  font-size:clamp(2rem, 6.6vw, 7.2rem);
-  line-height:.88;letter-spacing:-.025em;
+  font-size:clamp(1.7rem, 4vw, 4rem);
+  line-height:.95;letter-spacing:-.025em;
   margin:0 0 2rem;
   text-transform:uppercase;
   color:var(--paper);
-  max-width:16ch;
+  max-width:24ch;
 }
 .hero__title .line{display:block;overflow:hidden;padding-bottom:.06em}
 .hero__title .word{display:inline-block;will-change:transform;white-space:pre}
@@ -1000,11 +1000,11 @@ body.has-hero{padding-top:0}
 .phero__crumbs i{font-style:normal;color:var(--alert)}
 .phero__title{
   font-family:var(--f-display);font-weight:700;
-  font-size:clamp(2.6rem,8vw,8rem);
-  line-height:.86;letter-spacing:-.03em;
+  font-size:clamp(1.8rem,4.2vw,4rem);
+  line-height:.95;letter-spacing:-.03em;
   text-transform:uppercase;
   margin:0 0 1.8rem;
-  max-width:20ch;
+  max-width:24ch;
 }
 .phero__title em{font-style:italic;color:var(--alert);font-weight:400}
 .phero__lead{
@@ -1532,7 +1532,8 @@ body.has-hero{padding-top:0}
   .hero__sticker{width:110px;height:110px;top:5rem;right:1rem}
   .hero__row{grid-template-columns:1fr;gap:1.5rem}
   .hero__ctas{justify-content:flex-start}
-  .hero__title{font-size:clamp(2.4rem,11vw,5.5rem)}
+  .hero__title{font-size:clamp(1.7rem,5.8vw,3rem);max-width:26ch}
+  .phero__title{font-size:clamp(1.7rem,5.6vw,2.8rem);max-width:26ch}
   .stats__inner{grid-template-columns:repeat(2,1fr);gap:1.5rem}
   .hero__topbar{flex-direction:column;align-items:flex-start}
   .services{grid-template-columns:1fr}
@@ -1565,7 +1566,8 @@ body.has-hero{padding-top:0}
   .marquee__inner{gap:1.5rem}
   .marquee__inner span{gap:1.5rem}
   .marquee__inner i{width:18px;height:18px}
-  .hero__title{font-size:clamp(2.4rem,12vw,4.5rem)}
+  .hero__title{font-size:clamp(1.5rem,7vw,2.4rem)}
+  .phero__title{font-size:clamp(1.5rem,7vw,2.4rem)}
   .hero__meta{gap:1rem;font-size:10px}
   .hero__ticker .num{font-size:1.8rem}
   .process{grid-template-columns:1fr}

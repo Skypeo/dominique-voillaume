@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Bloquer dossiers techniques
+Disallow: /node_modules/
+Disallow: /shots/
+Disallow: /assets/css/
+Disallow: /assets/js/
+Disallow: /*.json$
+
+Sitemap: https://www.dominique-voillaume.com/sitemap.xml
